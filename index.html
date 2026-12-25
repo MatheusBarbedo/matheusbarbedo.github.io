@@ -4,164 +4,172 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Matheus Barbedo | Desenvolvedor Full Stack</title>
-<meta name="description" content="Desenvolvedor Full Stack .NET e Angular. APIs, integrações, sistemas web, apps desktop e automação com IA.">
-<meta property="og:title" content="Matheus Barbedo | Desenvolvedor Full Stack">
-<meta property="og:description" content="APIs, integrações, sistemas web, apps desktop e automação com IA.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://matheusbarbedo.github.io/">
-<meta property="og:image" content="https://matheusbarbedo.github.io/og.png">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Desenvolvedor Full Stack Sênior: .NET, Angular e React. APIs, sistemas web, apps desktop, agentes de IA e um jogo em Rust a caminho da Steam.">
 <link rel="canonical" href="https://matheusbarbedo.github.io/">
-<meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2318181b'/><text x='16' y='21.5' font-family='monospace' font-size='14' font-weight='700' fill='%23e98647' text-anchor='middle'>MB</text></svg>">
-<script>document.documentElement.classList.add("js")</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="pt-BR" href="https://matheusbarbedo.github.io/">
+<link rel="alternate" hreflang="en" href="https://matheusbarbedo.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://matheusbarbedo.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matheus Barbedo">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Matheus Barbedo | Desenvolvedor Full Stack">
+<meta property="og:description" content="Desenvolvedor Full Stack Sênior: .NET, Angular e React. APIs, sistemas web, apps desktop, agentes de IA e um jogo em Rust a caminho da Steam.">
+<meta property="og:url" content="https://matheusbarbedo.github.io/">
+<meta property="og:image" content="https://matheusbarbedo.github.io/og/home-pt.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paisagem de Vitória em pixel art: a Terceira Ponte, o Convento da Penha no alto do morro e a baía">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f7f9">
+<link rel="icon" href="/icone.svg" type="image/svg+xml">
+<link rel="preload" href="/fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){var t;try{t=localStorage.getItem("tema")}catch(e){}d.dataset.tema=t||(matchMedia("(prefers-color-scheme: dark)").matches?"noite":"dia");d.classList.add("js")})(document.documentElement)</script>
+<link rel="stylesheet" href="/css/estilo.css?v=f4579097">
+<link rel="modulepreload" href="/js/cena.js?v=2afa6a86">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Matheus Barbedo","url":"https://matheusbarbedo.github.io","jobTitle":"Desenvolvedor Full Stack Sênior","worksFor":{"@type":"Organization","name":"Autoglass"},"address":{"@type":"PostalAddress","addressLocality":"Vitória","addressRegion":"ES","addressCountry":"BR"},"sameAs":["https://github.com/MatheusBarbedo","https://www.linkedin.com/in/matheus-eugenio-barbedo-da-silva"]}</script>
 </head>
-<body>
-<a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
-
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a href="#top" class="logo">matheus<span>.</span>barbedo</a>
-    <nav aria-label="Seções">
-      <a href="#experiencia" data-i18n="nav.experience">Experiência</a>
-      <a href="#servicos" data-i18n="nav.services">Serviços</a>
-      <a href="projetos.html" data-i18n="nav.projects">Projetos</a>
+<body class="home">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="caixa topo-linha">
+    <a class="marca" href="/">matheus<i>.</i>barbedo</a>
+    <nav id="menu" popover aria-label="Seções">
+      <a href="/projetos/">Projetos</a>
+      <a href="/#experiencia">Experiência</a>
+      <a href="/#contato">Contato</a>
     </nav>
-    <div class="nav-actions">
-      <button id="lang" class="lang" type="button" aria-label="Switch to English">EN</button>
-      <a href="#contato" class="btn primary sm" data-i18n="cta.contact">Fale comigo</a>
+    <div class="topo-acoes">
+      <a class="botao-topo" href="/en/" hreflang="en" lang="en" aria-label="EN, view this page in English">EN</a>
+      <button class="botao-topo" id="tema" type="button" aria-label="Trocar entre dia e noite" title="Trocar entre dia e noite"><svg class="ico-sol" viewBox="0 0 256 256" aria-hidden="true"><path d="M120 40V16a8 8 0 0 1 16 0v24a8 8 0 0 1-16 0Zm72 88a64 64 0 1 1-64-64 64.1 64.1 0 0 1 64 64ZM58.3 69.7a8 8 0 0 0 11.4-11.4l-16-16a8 8 0 0 0-11.4 11.4Zm0 116.6-16 16a8 8 0 0 0 11.4 11.4l16-16a8 8 0 0 0-11.4-11.4ZM192 72a8 8 0 0 0 5.7-2.3l16-16a8 8 0 0 0-11.4-11.4l-16 16A8 8 0 0 0 192 72Zm5.7 114.3a8 8 0 0 0-11.4 11.4l16 16a8 8 0 0 0 11.4-11.4ZM48 128a8 8 0 0 0-8-8H16a8 8 0 0 0 0 16h24a8 8 0 0 0 8-8Zm80 80a8 8 0 0 0-8 8v24a8 8 0 0 0 16 0v-24a8 8 0 0 0-8-8Zm112-88h-24a8 8 0 0 0 0 16h24a8 8 0 0 0 0-16Z"/></svg><svg class="ico-lua" viewBox="0 0 256 256" aria-hidden="true"><path d="M235.5 143.9a8 8 0 0 0-8.1-2A104.1 104.1 0 0 1 98.1 28.6a8 8 0 0 0-10-10A104 104 0 1 0 237.5 152a8 8 0 0 0-2-8.1Z"/></svg></button>
+      <button class="botao-topo abre-menu" type="button" popovertarget="menu" aria-label="Menu"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M224 100H32a8 8 0 0 1 0-16h192a8 8 0 0 1 0 16Zm0 72H32a8 8 0 0 1 0-16h192a8 8 0 0 1 0 16Z"/></svg></button>
     </div>
   </div>
 </header>
-
-<main id="top">
-  <section class="hero wrap" id="conteudo">
-    <div class="hero-text">
-      <p class="eyebrow" data-i18n="hero.eyebrow">Desenvolvedor Full Stack Sênior</p>
-      <h1><span data-i18n="hero.title">Software sob medida, do back-end à tela.</span></h1>
-      <p class="lead" data-i18n="hero.lead">APIs, sistemas web e apps desktop com .NET, Angular e React, mais automações com IA para o trabalho repetitivo.</p>
-      <div class="cta">
-        <a href="#contato" class="btn primary" data-i18n="cta.contact">Fale comigo</a>
-        <a href="projetos.html" class="link-arrow" data-i18n="hero.cta2">Ver projetos</a>
-      </div>
+<main id="conteudo">
+<section class="heroi">
+  <div class="cena" role="img" aria-label="Paisagem de Vitória em pixel art: a Terceira Ponte, o Convento da Penha no alto do morro e a baía"><canvas id="cena" data-cena="/js/cena.js?v=2afa6a86"></canvas></div>
+  <button class="pausa-cena" id="pausa" type="button" data-pausar="Pausar a animação da paisagem" data-tocar="Retomar a animação da paisagem" aria-label="Pausar a animação da paisagem" hidden><svg class="ico-pausa" viewBox="0 0 256 256" aria-hidden="true"><path d="M112 56v144a12 12 0 0 1-12 12H72a12 12 0 0 1-12-12V56a12 12 0 0 1 12-12h28a12 12 0 0 1 12 12Zm72-12h-28a12 12 0 0 0-12 12v144a12 12 0 0 0 12 12h28a12 12 0 0 0 12-12V56a12 12 0 0 0-12-12Z"/></svg><svg class="ico-toca" viewBox="0 0 256 256" aria-hidden="true"><path d="M224 128a12 12 0 0 1-5.7 10.2l-128 78A12 12 0 0 1 72 206V50a12 12 0 0 1 18.3-10.2l128 78A12 12 0 0 1 224 128Z"/></svg></button>
+  <div class="caixa heroi-texto">
+    <p class="cargo">Desenvolvedor Full Stack Sênior, há 5 anos na Autoglass</p>
+    <h1>Software sob medida, do back-end à tela.</h1>
+    <p class="lead">APIs, sistemas web e apps desktop com .NET, Angular e React, mais automações com IA para o trabalho repetitivo.</p>
+    <p class="acoes"><a class="botao" href="#projetos">Ver projetos</a><a class="elo" href="#contato">Fale comigo</a></p>
+  </div>
+</section>
+<section class="caixa secao" id="projetos">
+  <h2>Projetos recentes</h2>
+  <article class="jogo revela">
+  <div class="video jogo-midia"><a href="/projetos/anime-survivor/" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" poster="/img/anime-survivor/partida.webp" data-video="/img/anime-survivor/partida" width="960" height="540"></video></a><button type="button" class="video-botao" data-tocar="Tocar vídeo" data-pausar="Pausar vídeo">Pausar vídeo</button></div>
+  <div class="jogo-texto">
+    <div>
+      <h3><a href="/projetos/anime-survivor/">Anime Survivor</a></h3>
+      <p class="tec">Rust, wgpu, winit, Steamworks</p>
     </div>
-    <aside class="now" aria-label="Status">
-      <dl>
-        <div><dt data-i18n="now.today">Hoje</dt><dd data-i18n="now.todayv">Dev Sênior na Autoglass</dd></div>
-        <div><dt data-i18n="now.xp">Experiência</dt><dd data-i18n="now.xpv">5 anos em produção</dd></div>
-        <div><dt data-i18n="now.base">Base</dt><dd data-i18n="now.basev">Vitória/ES, atendo remoto</dd></div>
-      </dl>
-    </aside>
-  </section>
-
-  <section id="experiencia" class="wrap section">
-    <h2 data-i18n="exp.title">Experiência</h2>
-    <div class="exp">
-      <div class="exp-side">
-        <h3>Autoglass</h3>
-        <p class="muted" data-i18n="exp.period">Mar/2021 até hoje</p>
-        <ol class="timeline">
-          <li><span>05/2024</span><span data-i18n="tl.4">Dev Sênior</span></li>
-          <li><span>01/2023</span><span data-i18n="tl.3">Dev Pleno</span></li>
-          <li><span>01/2022</span><span data-i18n="tl.2">Dev Júnior</span></li>
-          <li><span>03/2021</span><span data-i18n="tl.1">Estagiário</span></li>
-        </ol>
-      </div>
-      <div class="cases">
-        <article class="case reveal">
-          <h4 data-i18n="c1.t">Plataforma de vistorias, produto novo</h4>
-          <p class="tags">.NET 8, Angular 21, Oracle, NHibernate, AWS Cognito</p>
-          <p data-i18n="c1.d">Da concepção e modelagem até a entrega. Plataforma plug-and-play: novos clientes e integradores entram por configuração, sem código novo. Autenticação OAuth2 para seguradoras parceiras, WebApp de self-vistoria pelo celular e migrations Oracle com rollback seguro.</p>
-        </article>
-        <article class="case reveal">
-          <h4 data-i18n="c2.t">Sistema de vistorias legado</h4>
-          <p class="tags">.NET Framework, Dapper, REST, XML, SFTP, SQS</p>
-          <p data-i18n="c2.d">Evolução e sustentação de um sistema crítico integrado a várias seguradoras. Processamento assíncrono com filas, SMS e WhatsApp com rastreio de entrega e resposta a incidentes guiada por logs.</p>
-        </article>
-        <article class="case reveal">
-          <h4 data-i18n="c3.t">Orquestrador de agentes de IA</h4>
-          <p class="tags">Claude Code, GitHub Copilot, Evals, Context engineering</p>
-          <p data-i18n="c3.d">Criado por iniciativa própria para acelerar o meu dia a dia: um agente principal recebe a tarefa e conduz planejamento, delegação para agentes especialistas, validação e testes. Avaliação com golden dataset, memória entre tarefas e controle de custo por token. Inclui agentes consultores de .NET, Angular e Oracle baseados em fontes oficiais e um agente que abre e fecha release e hotfix pelo git flow.</p>
-        </article>
-        <ul class="bullets reveal">
-          <li data-i18n="b.1">Migração de Angular 18 para 21 em produção.</li>
-          <li data-i18n="b.2">Mensageria com SQS e Kafka; integrações com Infobip e Zenvia.</li>
-          <li data-i18n="b.3">Migração de CI/CD de Jenkins e Docker Swarm para Azure DevOps e Kubernetes, até a estabilização em produção.</li>
-          <li data-i18n="b.4">Incidentes e performance em produção: OOM de pod, reentrega de fila e relatórios lentos medidos com Grafana, Loki e Thanos; correções de apontamentos do Sonar.</li>
-        </ul>
-      </div>
+    <div>
+      <p>Jogo de sobrevivência contra hordas, em pixel art, a caminho da Steam. O motor é próprio, em Rust, e desenha até os menus: ele lê HTML e CSS sem navegador.</p>
+      <dl class="numeros"><div><dt>mapas</dt><dd>20</dd></div><div><dt>criaturas</dt><dd>100</dd></div><div><dt>linhas de Rust</dt><dd>78 mil</dd></div><div><dt>testes automáticos</dt><dd>106</dd></div></dl>
+      <p><a class="elo" href="/projetos/anime-survivor/" aria-label="Ver o projeto: Anime Survivor">Ver o projeto</a></p>
     </div>
-  </section>
-
-  <section id="destaques" class="wrap section">
-    <div class="section-head">
-      <h2 data-i18n="home.projects">Projetos em destaque</h2>
-      <a href="projetos.html" class="link-arrow" data-i18n="home.all">Todos os projetos</a>
+  </div>
+</article>
+  <article class="sala revela">
+  <div class="sala-texto">
+    <h3><a href="/projetos/esconderijo/">Esconderijo</a></h3>
+    <p class="tec">Node.js, JavaScript, xterm.js, Mermaid</p>
+    <p>Uma sala onde Claude, Codex e Gemini trabalham comigo na mesma conversa. Tarefa longa segue em segundo plano, com plano e avisos, e a conversa continua livre.</p>
+    <p><a class="elo" href="/projetos/esconderijo/" aria-label="Ver o projeto: Esconderijo">Ver o projeto</a></p>
+  </div>
+  <a class="sala-midia" href="/projetos/esconderijo/" tabindex="-1" aria-hidden="true"><img src="/img/esconderijo/sala-1500.webp" srcset="/img/esconderijo/sala-800.webp 800w, /img/esconderijo/sala-1500.webp 1500w" sizes="(min-width: 960px) 640px, 94vw" width="1500" height="1096" alt="" loading="lazy" decoding="async"><img class="sala-frente" src="/img/esconderijo/cartao-948.webp" srcset="/img/esconderijo/cartao-800.webp 800w, /img/esconderijo/cartao-948.webp 948w" sizes="(min-width: 960px) 420px, 84vw" width="948" height="416" alt="" loading="lazy" decoding="async"></a>
+</article>
+  <section class="ferramentas revela" aria-labelledby="ferramentas">
+  <h3 id="ferramentas">Duas ferramentas para agentes de IA, com código no GitHub</h3>
+  <article>
+    <h4><a href="/projetos/context-saver/">context-saver</a></h4>
+    <p>Comprime a saída dos comandos antes de ela chegar ao agente de IA. A saída completa fica guardada para quando ele precisar de um trecho.</p>
+    <a class="terminal" href="/projetos/context-saver/" tabindex="-1" aria-hidden="true"><img src="/img/context-saver/capa-1600.webp" srcset="/img/context-saver/capa-800.webp 800w, /img/context-saver/capa-1600.webp 1600w" sizes="(min-width: 960px) 580px, 94vw" width="1600" height="1000" alt="" loading="lazy" decoding="async"></a>
+    <p class="tec">O mesmo git diff: 385 linhas viram 11.</p>
+    <p class="elos"><a class="elo" href="/projetos/context-saver/" aria-label="Ver o projeto: context-saver">Ver o projeto</a><a class="elo" href="https://github.com/MatheusBarbedo/context-saver" target="_blank" rel="noopener">GitHub</a></p>
+  </article>
+  <article>
+    <h4><a href="/projetos/memory-saver/">memory-saver</a></h4>
+    <p>Memória em markdown para o Claude Code e o Codex. A regra certa chega ao agente na hora do pedido, com busca por significado que roda no próprio computador.</p>
+    <a class="terminal" href="/projetos/memory-saver/" tabindex="-1" aria-hidden="true"><img src="/img/memory-saver/busca-1600.webp" srcset="/img/memory-saver/busca-800.webp 800w, /img/memory-saver/busca-1600.webp 1600w" sizes="(min-width: 960px) 580px, 94vw" width="1600" height="957" alt="" loading="lazy" decoding="async"></a>
+    <p class="tec">Busca real numa memória de exemplo.</p>
+    <p class="elos"><a class="elo" href="/projetos/memory-saver/" aria-label="Ver o projeto: memory-saver">Ver o projeto</a><a class="elo" href="https://github.com/MatheusBarbedo/memory-saver" target="_blank" rel="noopener">GitHub</a></p>
+  </article>
+</section>
+  <div class="mosaico revela">
+    <article class="cartao m-largo" data-cat="web">
+  <a class="cartao-midia" href="/projetos/copylandia/" tabindex="-1" aria-hidden="true"><img src="/img/copylandia/selecao-1600.webp" srcset="/img/copylandia/selecao-800.webp 800w, /img/copylandia/selecao-1600.webp 1600w" sizes="(min-width: 960px) 680px, 94vw" width="1600" height="1000" alt="" loading="lazy" decoding="async"></a>
+  <div>
+    <h3><a href="/projetos/copylandia/">Copylândia</a></h3>
+    <p class="tec">.NET 8, Angular 18, EF Core, SQLite, pdf.js, Asaas</p>
+  </div>
+  <div>
+    <p>Autoatendimento de impressão. O cliente envia o PDF, escolhe as páginas, vê o preço na hora e paga com Pix, em ambiente de teste.</p>
+    <p><a class="elo" href="/projetos/copylandia/" aria-label="Ver o projeto: Copylândia">Ver o projeto</a></p>
+  </div>
+</article>
+    <article class="cartao m-estreito" data-cat="desktop">
+  <a class="cartao-midia" href="/projetos/nosso-dinheiro/" tabindex="-1" aria-hidden="true"><img src="/img/nosso-dinheiro/recorte-1600.webp" srcset="/img/nosso-dinheiro/recorte-800.webp 800w, /img/nosso-dinheiro/recorte-1600.webp 1600w" sizes="(min-width: 960px) 480px, 94vw" width="1600" height="1407" alt="" loading="lazy" decoding="async"></a>
+  <div>
+    <h3><a href="/projetos/nosso-dinheiro/">Nosso Dinheiro</a></h3>
+    <p class="tec">Tauri 2, React 19, TypeScript, Supabase</p>
+  </div>
+  <div>
+    <p>App desktop de finanças para casais: quem pagou o quê, o que ainda vence e quanto sobra em cada um dos próximos doze meses.</p>
+    <p><a class="elo" href="/projetos/nosso-dinheiro/" aria-label="Ver o projeto: Nosso Dinheiro">Ver o projeto</a></p>
+  </div>
+</article>
+    <article class="cartao m-cheio" data-cat="jogos">
+  <a class="cartao-midia" href="/projetos/boteco-do-baralho/" tabindex="-1" aria-hidden="true"><img src="/img/boteco-do-baralho/cenario-1600.webp" srcset="/img/boteco-do-baralho/cenario-800.webp 800w, /img/boteco-do-baralho/cenario-1600.webp 1600w" sizes="(min-width: 1280px) 1200px, 94vw" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+  <div>
+    <h3><a href="/projetos/boteco-do-baralho/">Boteco do Baralho</a></h3>
+    <p class="tec">Unity 6, C#, Steamworks, xUnit, Blender</p>
+  </div>
+  <div>
+    <p>Jogo 3D de cartas brasileiro em Unity, ambientado num boteco e começando pela Bisca. Os bots completam a mesa, e o online pela Steam está em teste.</p>
+    <p><a class="elo" href="/projetos/boteco-do-baralho/" aria-label="Ver o projeto: Boteco do Baralho">Ver o projeto</a></p>
+  </div>
+</article>
+  </div>
+  <p class="todos"><a class="botao claro" href="/projetos/">Todos os projetos</a></p>
+</section>
+<section class="faixa" id="experiencia">
+  <div class="caixa exp">
+    <div class="exp-lado">
+      <h2>Experiência</h2>
+      <p class="exp-empresa">Autoglass</p>
+      <p>Mar/2021 até hoje. 5 anos em produção. Vitória/ES, atendo remoto.</p>
+      <ol><li><span>05/2024</span> Dev Sênior</li><li><span>01/2023</span> Dev Pleno</li><li><span>01/2022</span> Dev Júnior</li><li><span>03/2021</span> Estagiário</li></ol>
     </div>
-    <div id="home-projects" class="projects"><noscript><p class="muted"><a href="projetos.html">Ver projetos</a></p></noscript></div>
-  </section>
-
-  <section id="servicos" class="wrap section">
-    <h2 data-i18n="services.title">O que eu faço</h2>
-    <ol class="services">
-      <li class="reveal">
-        <span class="num">01</span>
-        <h3 data-i18n="s1.t">APIs e integrações</h3>
-        <p data-i18n="s1.d">Back-end em C#/.NET robusto e rápido. Integração com sistemas de terceiros, Pix, webhooks, filas, SMS, WhatsApp, OAuth2 e AWS.</p>
-      </li>
-      <li class="reveal">
-        <span class="num">02</span>
-        <h3 data-i18n="s2.t">Sistemas web</h3>
-        <p data-i18n="s2.d">Painéis, portais e sistemas internos em Angular ou React, responsivos e ligados ao seu back-end, do protótipo à produção.</p>
-      </li>
-      <li class="reveal">
-        <span class="num">03</span>
-        <h3 data-i18n="s3.t">Apps desktop</h3>
-        <p data-i18n="s3.d">Aplicativos Windows leves com Tauri ou Electron, com instalador, atualização e funcionamento offline quando o projeto exige.</p>
-      </li>
-      <li class="reveal">
-        <span class="num">04</span>
-        <h3 data-i18n="s4.t">Automação e IA</h3>
-        <p data-i18n="s4.d">Agentes de IA, scripts e bots para tarefas repetitivas: processamento de vídeo, leitura de tela por OCR, fluxos com Claude e Copilot.</p>
-      </li>
-    </ol>
-  </section>
-
-  <section class="wrap section">
-    <h2 data-i18n="stack.title">Stack</h2>
-    <dl class="stack reveal">
-      <div><dt>Back-end</dt><dd>C#, .NET 8, ASP.NET Core, Minimal API, Dapper, NHibernate, EF Core, xUnit</dd></div>
-      <div><dt>Front-end</dt><dd>Angular, React, Vue 3, TypeScript, HTML, CSS</dd></div>
-      <div><dt data-i18n="stack.data">Cloud e dados</dt><dd>AWS S3, SQS, Cognito, Oracle PL/SQL, MongoDB, Supabase, Liquibase, Kafka</dd></div>
-      <div><dt>Desktop</dt><dd>Tauri 2, Electron, Python, C++</dd></div>
-      <div><dt data-i18n="stack.ai">IA e automação</dt><dd>Claude Code, GitHub Copilot, OCR, OpenCV, ffmpeg, Node.js</dd></div>
-      <div><dt data-i18n="stack.ops">Operação</dt><dd>Azure DevOps, Kubernetes, Grafana, Loki, Thanos, Kibana, SonarQube, Ansible</dd></div>
-    </dl>
-  </section>
-
-  <section id="contato" class="wrap section contact">
-    <h2 class="contact-title" data-i18n="contact.title">Fale comigo</h2>
-    <div class="mail">
-      <a href="mailto:matheus.barbedo.2001@gmail.com" class="mail-link">matheus.barbedo.2001@gmail.com</a>
-      <button id="copy" class="btn sm" type="button" data-i18n="contact.copy">Copiar</button>
-      <span id="copy-status" class="sr-only" role="status"></span>
+    <div class="exp-casos">
+      <article><h3>Plataforma de vistorias, produto novo</h3><p class="tec">.NET 8, Angular 21, Oracle, NHibernate, AWS Cognito</p><p>Da concepção e modelagem até a entrega. Plataforma plug-and-play: novos clientes e integradores entram por configuração, sem código novo. Autenticação OAuth2 para seguradoras parceiras, WebApp de self-vistoria pelo celular e migrations Oracle com rollback seguro.</p></article>
+      <article><h3>Sistema de vistorias legado</h3><p class="tec">.NET Framework, Dapper, REST, XML, SFTP, SQS</p><p>Evolução e sustentação de um sistema crítico integrado a várias seguradoras. Processamento assíncrono com filas, SMS e WhatsApp com rastreio de entrega e resposta a incidentes guiada por logs.</p></article>
+      <article><h3>Orquestrador de agentes de IA</h3><p class="tec">Claude Code, GitHub Copilot, Evals, Context engineering</p><p>Criado por iniciativa própria para acelerar o meu dia a dia: um agente principal recebe a tarefa e conduz planejamento, delegação para agentes especialistas, validação e testes. Avaliação com golden dataset, memória entre tarefas e controle de custo por token. Inclui agentes consultores de .NET, Angular e Oracle baseados em fontes oficiais e um agente que abre e fecha release e hotfix pelo git flow.</p></article>
+      <article><h3>Outras entregas</h3><ul><li>Migração de Angular 18 para 21 em produção.</li><li>Mensageria com SQS e Kafka; integrações com Infobip e Zenvia.</li><li>Migração de CI/CD de Jenkins e Docker Swarm para Azure DevOps e Kubernetes, até a estabilização em produção.</li><li>Incidentes e performance em produção: OOM de pod, reentrega de fila e relatórios lentos medidos com Grafana, Loki e Thanos; correções de apontamentos do Sonar.</li></ul></article>
     </div>
-    <ul class="socials">
-      <li><a href="https://www.linkedin.com/in/matheus-eugenio-barbedo-da-silva" target="_blank" rel="noopener" class="link-arrow">LinkedIn</a></li>
-      <li><a href="https://github.com/MatheusBarbedo" target="_blank" rel="noopener" class="link-arrow">GitHub</a></li>
-    </ul>
-  </section>
+  </div>
+</section>
+<section class="caixa secao servicos">
+  <h2>O que eu faço</h2>
+  <div><article><h3>APIs e integrações</h3><p>Back-end em C#/.NET robusto e rápido. Integração com sistemas de terceiros, Pix, webhooks, filas, SMS, WhatsApp, OAuth2 e AWS.</p></article><article><h3>Sistemas web</h3><p>Painéis, portais e sistemas internos em Angular ou React, responsivos e ligados ao seu back-end, do protótipo à produção.</p></article><article><h3>Apps desktop</h3><p>Aplicativos Windows leves com Tauri ou Electron, com instalador, atualização e funcionamento offline quando o projeto exige.</p></article><article><h3>Automação e IA</h3><p>Agentes de IA, scripts e bots para tarefas repetitivas: processamento de vídeo, leitura de tela por OCR, fluxos com Claude, Codex e Copilot.</p></article></div>
+</section>
+<section class="caixa secao pilha">
+  <h2>Stack</h2>
+  <dl><div><dt>Back-end</dt><dd>C#, .NET 8, ASP.NET Core, Minimal API, Dapper, NHibernate, EF Core, xUnit</dd></div><div><dt>Front-end</dt><dd>Angular, React, Vue 3, TypeScript, HTML, CSS</dd></div><div><dt>Cloud e dados</dt><dd>AWS S3, SQS, Cognito, Oracle PL/SQL, MongoDB, Supabase, Liquibase, Kafka</dd></div><div><dt>Operação</dt><dd>Azure DevOps, Kubernetes, Grafana, Loki, Thanos, Kibana, SonarQube, Ansible</dd></div><div><dt>Desktop</dt><dd>Tauri 2, Electron, Rust, C++, Python</dd></div><div><dt>IA e automação</dt><dd>Claude Code, Codex, GitHub Copilot, embeddings, OCR, OpenCV, ffmpeg, Node.js</dd></div><div><dt>Jogos</dt><dd>Rust com wgpu, Unity 6, Steamworks, Blender por script</dd></div></dl>
+</section>
+<section class="caixa secao contato" id="contato">
+  <h2>Fale comigo</h2>
+  <p class="email"><a href="mailto:matheus.barbedo.2001@gmail.com">matheus.barbedo.2001@gmail.com</a> <button class="botao claro" type="button" id="copiar" data-email="matheus.barbedo.2001@gmail.com" data-feito="Copiado">Copiar</button><span class="so-leitor" id="copiado" role="status"></span></p>
+  <p class="elos"><a class="elo" href="https://www.linkedin.com/in/matheus-eugenio-barbedo-da-silva" target="_blank" rel="noopener">LinkedIn</a><a class="elo" href="https://github.com/MatheusBarbedo" target="_blank" rel="noopener">GitHub</a></p>
+</section>
 </main>
-
-<footer class="wrap footer">
-  <p>© <span id="year"></span> Matheus Eugênio Barbedo da Silva</p>
+<footer class="caixa rodape">
+  <nav class="elos" aria-label="Rodapé"><a class="elo" href="/projetos/">Projetos</a><a class="elo" href="/#experiencia">Experiência</a></nav>
+  <p>© 2026 Matheus Eugênio Barbedo da Silva<br>A paisagem do topo é Vitória vista da baía. O seu navegador desenha cada quadro na hora, sem imagem nem vídeo.</p>
 </footer>
-
-<script src="main.js"></script>
+<aside class="sugestao" id="sugestao" lang="en" aria-label="Language" hidden><a href="/en/">This page is also available in English.</a><button type="button" aria-label="Dismiss"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M205.7 194.3a8 8 0 0 1-11.4 11.4L128 139.3l-66.3 66.4a8 8 0 0 1-11.4-11.4l66.4-66.3-66.4-66.3a8 8 0 0 1 11.4-11.4l66.3 66.4 66.3-66.4a8 8 0 0 1 11.4 11.4L139.3 128Z"/></svg></button></aside>
+<script type="module" src="/js/site.js?v=a052a077"></script>
 </body>
 </html>

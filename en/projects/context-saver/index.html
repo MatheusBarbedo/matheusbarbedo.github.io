@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>context-saver | Matheus Barbedo</title>
+<meta name="description" content="Compresses command output before it reaches the AI agent. It reads less, and the full output is kept.">
+<link rel="canonical" href="https://matheusbarbedo.github.io/en/projects/context-saver/">
+<link rel="alternate" hreflang="pt-BR" href="https://matheusbarbedo.github.io/projetos/context-saver/">
+<link rel="alternate" hreflang="en" href="https://matheusbarbedo.github.io/en/projects/context-saver/">
+<link rel="alternate" hreflang="x-default" href="https://matheusbarbedo.github.io/projetos/context-saver/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matheus Barbedo">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="context-saver | Matheus Barbedo">
+<meta property="og:description" content="Compresses command output before it reaches the AI agent. It reads less, and the full output is kept.">
+<meta property="og:url" content="https://matheusbarbedo.github.io/en/projects/context-saver/">
+<meta property="og:image" content="https://matheusbarbedo.github.io/og/context-saver-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="context-saver: 385 lines become 11 before they reach the AI agent.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f7f9">
+<link rel="icon" href="/icone.svg" type="image/svg+xml">
+<link rel="preload" href="/fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){var t;try{t=localStorage.getItem("tema")}catch(e){}d.dataset.tema=t||(matchMedia("(prefers-color-scheme: dark)").matches?"noite":"dia");d.classList.add("js")})(document.documentElement)</script>
+<link rel="stylesheet" href="/css/estilo.css?v=f4579097">
+</head>
+<body class="pagina-projeto">
+<a class="pular" href="#conteudo">Skip to content</a>
+<header class="topo">
+  <div class="caixa topo-linha">
+    <a class="marca" href="/en/">matheus<i>.</i>barbedo</a>
+    <nav id="menu" popover aria-label="Sections">
+      <a href="/en/projects/">Projects</a>
+      <a href="/en/#experiencia">Experience</a>
+      <a href="/en/#contato">Contact</a>
+    </nav>
+    <div class="topo-acoes">
+      <a class="botao-topo" href="/projetos/context-saver/" hreflang="pt-BR" lang="pt-BR" aria-label="PT, ver esta página em português">PT</a>
+      <button class="botao-topo" id="tema" type="button" aria-label="Switch between day and night" title="Switch between day and night"><svg class="ico-sol" viewBox="0 0 256 256" aria-hidden="true"><path d="M120 40V16a8 8 0 0 1 16 0v24a8 8 0 0 1-16 0Zm72 88a64 64 0 1 1-64-64 64.1 64.1 0 0 1 64 64ZM58.3 69.7a8 8 0 0 0 11.4-11.4l-16-16a8 8 0 0 0-11.4 11.4Zm0 116.6-16 16a8 8 0 0 0 11.4 11.4l16-16a8 8 0 0 0-11.4-11.4ZM192 72a8 8 0 0 0 5.7-2.3l16-16a8 8 0 0 0-11.4-11.4l-16 16A8 8 0 0 0 192 72Zm5.7 114.3a8 8 0 0 0-11.4 11.4l16 16a8 8 0 0 0 11.4-11.4ZM48 128a8 8 0 0 0-8-8H16a8 8 0 0 0 0 16h24a8 8 0 0 0 8-8Zm80 80a8 8 0 0 0-8 8v24a8 8 0 0 0 16 0v-24a8 8 0 0 0-8-8Zm112-88h-24a8 8 0 0 0 0 16h24a8 8 0 0 0 0-16Z"/></svg><svg class="ico-lua" viewBox="0 0 256 256" aria-hidden="true"><path d="M235.5 143.9a8 8 0 0 0-8.1-2A104.1 104.1 0 0 1 98.1 28.6a8 8 0 0 0-10-10A104 104 0 1 0 237.5 152a8 8 0 0 0-2-8.1Z"/></svg></button>
+      <button class="botao-topo abre-menu" type="button" popovertarget="menu" aria-label="Menu"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M224 100H32a8 8 0 0 1 0-16h192a8 8 0 0 1 0 16Zm0 72H32a8 8 0 0 1 0-16h192a8 8 0 0 1 0 16Z"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="conteudo">
+<article class="caixa projeto">
+  <header>
+    <p class="voltar"><a href="/en/projects/"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M165.7 202.3a8 8 0 0 1-11.4 11.4l-80-80a8 8 0 0 1 0-11.4l80-80a8 8 0 0 1 11.4 11.4L91.3 128Z"/></svg>Projects</a></p>
+    <h1>context-saver</h1>
+    <p class="lead">Compresses command output before it reaches the AI agent. It reads less, and the full output is kept.</p>
+    <dl class="fatos"><div><dt>Period</dt><dd>Sep to Nov 2026</dd></div><div><dt>Status</dt><dd>Public, in regular use</dd></div><div><dt>Dependencies</dt><dd>None</dd></div><div><dt>Code</dt><dd><a class="elo" href="https://github.com/MatheusBarbedo/context-saver" target="_blank" rel="noopener">GitHub</a></dd></div><div class="fatos-stack"><dt>Stack</dt><dd>Node.js, Claude Code, GitHub Copilot, Codex</dd></div></dl>
+  </header>
+  <div class="par"><figure class="fig"><a class="zoom" href="/img/context-saver/antes-1600.webp" aria-label="Enlarge image: Terminal with the start of a long git diff, line by line"><img src="/img/context-saver/antes-1600.webp" srcset="/img/context-saver/antes-800.webp 800w, /img/context-saver/antes-1600.webp 1600w" sizes="(min-width: 960px) 580px, 94vw" width="1600" height="866" alt="Terminal with the start of a long git diff, line by line" fetchpriority="high"></a><figcaption>Without context-saver: 385 lines, 24,253 characters.</figcaption></figure><figure class="fig"><a class="zoom" href="/img/context-saver/depois-1600.webp" aria-label="Enlarge image: Terminal with the same git diff summarized as nine files and the path to the full output"><img src="/img/context-saver/depois-1600.webp" srcset="/img/context-saver/depois-800.webp 800w, /img/context-saver/depois-1600.webp 1600w" sizes="(min-width: 960px) 580px, 94vw" width="1600" height="866" alt="Terminal with the same git diff summarized as nine files and the path to the full output" fetchpriority="high"></a><figcaption>With it, the same command: 11 lines, 485 characters.</figcaption></figure></div>
+  <section class="texto"><h2>How it works</h2><div><p>A hook swaps the agent's command for a version that runs the original, cuts the noise and returns the summary with the real exit code. The full output stays in a file for 24 hours, and the summary says where it is. The agent opens only the part it needs.</p></div></section>
+  <section class="medida"><h2>Measured on the memory-saver repository</h2><div><table><thead><tr><th scope="col">Command</th><th scope="col">Before <small>(characters)</small></th><th scope="col">After <small>(characters)</small></th></tr></thead><tbody><tr><th scope="row"><code>git log -p -3</code></th><td style="--v:1.0000">79,725</td><td style="--v:0.0330">2,627</td></tr><tr><th scope="row"><code>git diff HEAD~3 HEAD</code></th><td style="--v:0.7201">57,406</td><td style="--v:0.0118">937</td></tr><tr><th scope="row"><code>npm test</code></th><td style="--v:0.1095">8,731</td><td style="--v:0.0054">432</td></tr><tr><th scope="row"><code>git status</code></th><td style="--v:0.0013">104</td><td style="--v:0.0013">104</td></tr></tbody></table><p class="tec">Measured on Dec 25, 2026. Short output goes through unchanged.</p></div></section>
+  <section class="texto"><h2>Day to day, the gain is smaller</h2><div><p>Across 134 commands logged since mid-November, the total saving was 28% of tokens, because most output is already short. Almost all of the gain came from two long diffs.</p></div></section>
+  <section class="texto"><h2>When it stays out of the way</h2><div><p>Commands with pipes or redirection, searches that delete files and processes that keep running go straight through, exactly as the agent wrote them. There are 169 tests, and one group covers only what must not be touched.</p></div></section>
+  <nav class="proximo" aria-label="Next project"><a href="/en/projects/copylandia/"><span>Next project</span><strong>Copylândia</strong><img src="/img/copylandia/selecao-1600.webp" srcset="/img/copylandia/selecao-800.webp 800w, /img/copylandia/selecao-1600.webp 1600w" sizes="(min-width: 960px) 420px, 60vw" width="1600" height="1000" alt="" loading="lazy" decoding="async"></a></nav>
+</article>
+<dialog id="ampliada" aria-label="Enlarge image"><button type="button" class="botao claro" data-fechar>Close</button><div class="rolo"><img alt=""></div><p></p></dialog>
+</main>
+<footer class="caixa rodape">
+  <nav class="elos" aria-label="Footer"><a class="elo" href="/en/projects/">Projects</a><a class="elo" href="/en/#experiencia">Experience</a><a class="elo" href="mailto:matheus.barbedo.2001@gmail.com">matheus.barbedo.2001@gmail.com</a><a class="elo" href="https://www.linkedin.com/in/matheus-eugenio-barbedo-da-silva" target="_blank" rel="noopener">LinkedIn</a><a class="elo" href="https://github.com/MatheusBarbedo" target="_blank" rel="noopener">GitHub</a></nav>
+  <p>© 2026 Matheus Eugênio Barbedo da Silva</p>
+</footer>
+<script type="module" src="/js/site.js?v=a052a077"></script>
+</body>
+</html>
