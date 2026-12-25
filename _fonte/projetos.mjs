@@ -289,7 +289,7 @@ export const projetos = [
     links: [["Front-end", gh + "copylandia-frontend"], ["Back-end", gh + "copylandia-backend"]],
     fatos: [
       { pt: ["Ano", "2025"], en: ["Year", "2025"] },
-      { pt: ["Contexto", "Trabalho de conclusão de curso"], en: ["Context", "Undergraduate capstone project"] },
+      { pt: ["Contexto", "Trabalho de conclusão de curso, em trio"], en: ["Context", "Undergraduate capstone project, team of three"] },
       { pt: ["Papel", "Código do front-end e do back-end"], en: ["Role", "Front-end and back-end code"] },
       { pt: ["Código"], en: ["Code"], links: [["Front-end", gh + "copylandia-frontend"], ["Back-end", gh + "copylandia-backend"]] },
     ],

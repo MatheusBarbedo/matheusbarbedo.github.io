@@ -24,7 +24,7 @@
 <link rel="icon" href="/icone.svg" type="image/svg+xml">
 <link rel="preload" href="/fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <script>(function(d){var t;try{t=localStorage.getItem("tema")}catch(e){}d.dataset.tema=t||(matchMedia("(prefers-color-scheme: dark)").matches?"noite":"dia");d.classList.add("js")})(document.documentElement)</script>
-<link rel="stylesheet" href="/css/estilo.css?v=f4579097">
+<link rel="stylesheet" href="/css/estilo.css?v=762cde14">
 </head>
 <body class="pagina-projeto">
 <a class="pular" href="#conteudo">Skip to content</a>
@@ -49,7 +49,7 @@
     <p class="voltar"><a href="/en/projects/"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M165.7 202.3a8 8 0 0 1-11.4 11.4l-80-80a8 8 0 0 1 0-11.4l80-80a8 8 0 0 1 11.4 11.4L91.3 128Z"/></svg>Projects</a></p>
     <h1>Copylândia</h1>
     <p class="lead">A self-service printing prototype: the customer uploads a PDF, picks the pages, sees the price right away and pays with Pix, Brazil's instant payment.</p>
-    <dl class="fatos"><div><dt>Year</dt><dd>2025</dd></div><div><dt>Context</dt><dd>Undergraduate capstone project</dd></div><div><dt>Role</dt><dd>Front-end and back-end code</dd></div><div><dt>Code</dt><dd><a class="elo" href="https://github.com/MatheusBarbedo/copylandia-frontend" target="_blank" rel="noopener">Front-end</a> <a class="elo" href="https://github.com/MatheusBarbedo/copylandia-backend" target="_blank" rel="noopener">Back-end</a></dd></div><div class="fatos-stack"><dt>Stack</dt><dd>.NET 8, Angular 18, EF Core, SQLite, pdf.js, Asaas</dd></div></dl>
+    <dl class="fatos"><div><dt>Year</dt><dd>2025</dd></div><div><dt>Context</dt><dd>Undergraduate capstone project, team of three</dd></div><div><dt>Role</dt><dd>Front-end and back-end code</dd></div><div><dt>Code</dt><dd><a class="elo" href="https://github.com/MatheusBarbedo/copylandia-frontend" target="_blank" rel="noopener">Front-end</a> <a class="elo" href="https://github.com/MatheusBarbedo/copylandia-backend" target="_blank" rel="noopener">Back-end</a></dd></div><div class="fatos-stack"><dt>Stack</dt><dd>.NET 8, Angular 18, EF Core, SQLite, pdf.js, Asaas</dd></div></dl>
   </header>
   <figure class="fig larga"><a class="zoom" href="/img/copylandia/selecao-1600.webp" aria-label="Enlarge image: Screen with PDF page thumbnails, six of them selected, print options and the price"><img class="fig larga" src="/img/copylandia/selecao-1600.webp" srcset="/img/copylandia/selecao-800.webp 800w, /img/copylandia/selecao-1600.webp 1600w" sizes="(min-width: 1280px) 1200px, 94vw" width="1600" height="1000" alt="Screen with PDF page thumbnails, six of them selected, print options and the price" fetchpriority="high"></a><figcaption>Thumbnails are drawn in the browser with pdf.js, and the price updates on every click. The interface is in Portuguese.</figcaption></figure>
   <section class="passos"><h2>From PDF to paper</h2><ol><li><h3>Upload</h3><p>The .NET API stores the PDF and creates the order.</p></li><li><h3>Choose</h3><p>The customer picks pages, color and copies. The price comes from the server.</p></li><li><h3>Pay</h3><p>The API creates a Pix key on Asaas and the screen shows the QR code.</p></li><li><h3>Confirm</h3><p>The webhook marks the order as paid and records the print job in the database.</p></li><li><h3>Print</h3><p>A program on the printer's computer reads the queue folder and prints.</p></li></ol></section>
@@ -63,6 +63,6 @@
   <nav class="elos" aria-label="Footer"><a class="elo" href="/en/projects/">Projects</a><a class="elo" href="/en/#experiencia">Experience</a><a class="elo" href="mailto:matheus.barbedo.2001@gmail.com">matheus.barbedo.2001@gmail.com</a><a class="elo" href="https://www.linkedin.com/in/matheus-eugenio-barbedo-da-silva" target="_blank" rel="noopener">LinkedIn</a><a class="elo" href="https://github.com/MatheusBarbedo" target="_blank" rel="noopener">GitHub</a></nav>
   <p>© 2026 Matheus Eugênio Barbedo da Silva</p>
 </footer>
-<script type="module" src="/js/site.js?v=a052a077"></script>
+<script type="module" src="/js/site.js?v=9a9ed01f"></script>
 </body>
 </html>
