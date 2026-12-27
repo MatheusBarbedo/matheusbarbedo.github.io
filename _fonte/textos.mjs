@@ -46,7 +46,7 @@ export const T = {
       resumo: `${anos} anos em produção. Vitória/ES, atendo remoto.`,
       linha: [["05/2024", "Dev Sênior"], ["01/2023", "Dev Pleno"], ["01/2022", "Dev Júnior"], ["03/2021", "Estagiário"]],
       casos: [
-        { h: "Plataforma de vistorias, produto novo", s: ".NET 8, Angular 21, Oracle, NHibernate, AWS Cognito", p: "Da concepção e modelagem até a entrega. Plataforma plug-and-play: novos clientes e integradores entram por configuração, sem código novo. Autenticação OAuth2 para seguradoras parceiras, WebApp de self-vistoria pelo celular e migrations Oracle com rollback seguro." },
+        { h: "Plataforma de vistorias, produto novo", s: ".NET 10, Angular 21, Oracle, NHibernate, AWS Cognito", p: "Da concepção e modelagem até a entrega. Plataforma plug-and-play: novos clientes e integradores entram por configuração, sem código novo. Autenticação OAuth2 para seguradoras parceiras, WebApp de self-vistoria pelo celular e migrations Oracle com rollback seguro." },
         { h: "Sistema de vistorias legado", s: ".NET Framework, Dapper, REST, XML, SFTP, SQS", p: "Evolução e sustentação de um sistema crítico integrado a várias seguradoras. Processamento assíncrono com filas, SMS e WhatsApp com rastreio de entrega e resposta a incidentes guiada por logs." },
         { h: "Orquestrador de agentes de IA", s: "Claude Code, GitHub Copilot, Evals, Context engineering", p: "Criado por iniciativa própria para acelerar o meu dia a dia: um agente principal recebe a tarefa e conduz planejamento, delegação para agentes especialistas, validação e testes. Avaliação com golden dataset, memória entre tarefas e controle de custo por token. Inclui agentes consultores de .NET, Angular e Oracle baseados em fontes oficiais e um agente que abre e fecha release e hotfix pelo git flow." },
       ],
@@ -70,7 +70,7 @@ export const T = {
     stack: {
       h: "Stack",
       grupos: [
-        ["Back-end", "C#, .NET 8, ASP.NET Core, Minimal API, Dapper, NHibernate, EF Core, xUnit"],
+        ["Back-end", "C#, .NET 8/10, ASP.NET Core, Minimal API, Dapper, NHibernate, EF Core, xUnit"],
         ["Front-end", "Angular, React, Vue 3, TypeScript, HTML, CSS"],
         ["Cloud e dados", "AWS S3, SQS, Cognito, Oracle PL/SQL, MongoDB, Supabase, Liquibase, Kafka"],
         ["Operação", "Azure DevOps, Kubernetes, Grafana, Loki, Thanos, Kibana, SonarQube, Ansible"],
@@ -127,7 +127,7 @@ export const T = {
       resumo: `${anos} years in production. Vitória, Brazil, working remotely.`,
       linha: [["05/2024", "Senior Dev"], ["01/2023", "Mid-level Dev"], ["01/2022", "Junior Dev"], ["03/2021", "Intern"]],
       casos: [
-        { h: "Vehicle inspection platform, new product", s: ".NET 8, Angular 21, Oracle, NHibernate, AWS Cognito", p: "From discovery and data modeling to delivery. Plug-and-play platform: new clients and integrators are onboarded through configuration, no new code. OAuth2 authentication for partner insurers, mobile self-inspection web app and Oracle migrations with safe rollback." },
+        { h: "Vehicle inspection platform, new product", s: ".NET 10, Angular 21, Oracle, NHibernate, AWS Cognito", p: "From discovery and data modeling to delivery. Plug-and-play platform: new clients and integrators are onboarded through configuration, no new code. OAuth2 authentication for partner insurers, mobile self-inspection web app and Oracle migrations with safe rollback." },
         { h: "Legacy vehicle inspection system", s: ".NET Framework, Dapper, REST, XML, SFTP, SQS", p: "Evolution and support of a critical system integrated with several insurers. Asynchronous processing with queues, SMS and WhatsApp delivery tracking and incident response guided by logs." },
         { h: "AI agent orchestrator", s: "Claude Code, GitHub Copilot, Evals, Context engineering", p: "Built on my own initiative to speed up my daily work: a main agent takes a task and drives planning, delegation to specialist agents, validation and testing. Evaluation with a golden dataset, memory across tasks and per-token cost control. Includes .NET, Angular and Oracle advisor agents backed by official sources and an agent that opens and closes git flow releases and hotfixes." },
       ],
@@ -151,7 +151,7 @@ export const T = {
     stack: {
       h: "Stack",
       grupos: [
-        ["Back-end", "C#, .NET 8, ASP.NET Core, Minimal API, Dapper, NHibernate, EF Core, xUnit"],
+        ["Back-end", "C#, .NET 8/10, ASP.NET Core, Minimal API, Dapper, NHibernate, EF Core, xUnit"],
         ["Front-end", "Angular, React, Vue 3, TypeScript, HTML, CSS"],
         ["Cloud and data", "AWS S3, SQS, Cognito, Oracle PL/SQL, MongoDB, Supabase, Liquibase, Kafka"],
         ["Operations", "Azure DevOps, Kubernetes, Grafana, Loki, Thanos, Kibana, SonarQube, Ansible"],
